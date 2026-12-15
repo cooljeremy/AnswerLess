@@ -1,0 +1,3 @@
+bins: 10
+folds: 5
+seed: 42

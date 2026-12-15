@@ -1,0 +1,7 @@
+backbone: Qwen/Qwen3-8B
+encoder: sentence-transformers/all-MiniLM-L6-v2
+adapter: null
+max_new_tokens: 768
+temperature: 0.7
+top_k: 20
+intent_temperature: 1.0

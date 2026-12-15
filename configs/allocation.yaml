@@ -1,0 +1,10 @@
+alpha: 0.55
+gamma: 0.90
+cost: 0.15
+prose_skip: 0.13
+structured_skip: 0.04
+signpost_gain: 0.07
+tau: 0.20
+rho: 0.25
+turn_discount: 0.85
+capacity: 6

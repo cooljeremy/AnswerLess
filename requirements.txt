@@ -1,0 +1,11 @@
+torch>=2.2
+transformers>=4.51
+peft>=0.15
+accelerate
+sentence-transformers
+faiss-cpu
+numpy
+scipy
+statsmodels
+pandas
+PyYAML
